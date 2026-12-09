@@ -1,0 +1,16 @@
+﻿,real,pred_Ridge (lineal),pred_Gradient Boosting (árboles),sleep_quality_score,sleep_duration_hrs,stress_score,sleep_disorder_risk,mental_health_condition,occupation,day_type,exercise_day
+61735,29.8,50.27,53.53,4.3,5.95,5.5,Mild,Both,Software Engineer,Weekday,0
+15733,75.9,52.12,52.27,2.9,5.77,6.7,Mild,Anxiety,Software Engineer,Weekday,1
+39624,64.3,42.88,42.31,4.4,5.45,3.7,Mild,Healthy,Software Engineer,Weekday,0
+44406,20.4,42.7,42.25,3.5,5.48,6.7,Healthy,Healthy,Nurse,Weekday,0
+98590,7.1,28.32,28.67,3.0,5.62,8.0,Mild,Healthy,Nurse,Weekday,0
+47484,89.7,63.47,68.71,5.2,6.59,2.1,Mild,Depression,Retired,Weekday,1
+84911,65.7,49.91,44.77,4.1,4.81,7.9,Mild,Healthy,Doctor,Weekday,1
+76799,43.3,60.66,64.15,3.9,6.23,5.3,Mild,Healthy,Software Engineer,Weekday,1
+84778,58.7,75.72,79.13,5.8,6.89,7.9,Healthy,Healthy,Doctor,Weekend,1
+87000,88.4,72.47,68.09,5.6,5.88,5.6,Healthy,Healthy,Sales,Weekday,1
+45259,96.4,78.96,76.2,6.1,8.23,6.2,Healthy,Healthy,Freelancer,Weekday,1
+64945,75.3,56.9,55.3,5.0,6.04,6.9,Mild,Anxiety,Sales,Weekday,0
+49234,41.8,61.95,61.72,5.4,5.63,6.5,Healthy,Healthy,Student,Weekday,1
+96279,26.8,45.09,46.57,5.1,5.47,5.4,Mild,Healthy,Software Engineer,Weekday,0
+72538,27.5,47.91,47.23,4.2,5.67,6.8,Healthy,Anxiety,Driver,Weekend,0

@@ -1,0 +1,4 @@
+﻿variable,exactitud_sin_objetivo,exactitud_con_objetivo,principales_determinantes
+sleep_disorder_risk,0.7527799874506814,0.7544899601512965,"sleep_quality_score (0.67), bmi (0.13), sleep_duration_hrs (0.12)"
+felt_rested,0.7382500056475935,0.7382300054475915,"sleep_quality_score (0.65), sleep_duration_hrs (0.25), wake_episodes_per_night (0.06)"
+sleep_quality_score,,,R² al predecirla con el resto de predictores = 0.837

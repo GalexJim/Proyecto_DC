@@ -1,0 +1,33 @@
+﻿variable,tipo_pandas,rol,faltantes,valores_unicos,mean,std,min,max,atipicos_RIC,n_en_minimo,n_en_maximo
+person_id,int64,identificador,0,100000,50000.5,28867.66,1.0,100000.0,,,
+age,int64,numérica,0,52,34.71,11.04,18.0,69.0,341.0,2444.0,86.0
+gender,str,categórica,0,3,,,,,,,
+occupation,str,categórica,0,12,,,,,,,
+bmi,float64,numérica,0,277,26.29,4.48,16.0,45.0,341.0,1243.0,1.0
+country,str,categórica,0,15,,,,,,,
+sleep_duration_hrs,float64,numérica,0,750,6.42,1.27,3.0,10.5,545.0,153.0,146.0
+sleep_quality_score,float64,numérica,0,89,4.87,1.51,1.0,10.0,12.0,526.0,1.0
+rem_percentage,float64,numérica,0,201,20.24,3.41,10.0,30.0,778.0,244.0,148.0
+deep_sleep_percentage,float64,numérica,0,251,20.25,4.25,5.0,30.0,402.0,13.0,1047.0
+sleep_latency_mins,int64,numérica,0,56,19.84,7.58,1.0,58.0,368.0,358.0,1.0
+wake_episodes_per_night,int64,numérica,0,9,3.35,1.92,0.0,8.0,0.0,4467.0,3250.0
+caffeine_mg_before_bed,int64,numérica,0,8,38.85,69.4,0.0,400.0,2408.0,65010.0,669.0
+alcohol_units_before_bed,float64,numérica,0,7,0.6,1.06,0.0,6.0,7572.0,68923.0,179.0
+screen_time_before_bed_mins,int64,numérica,0,179,63.54,44.55,2.0,180.0,5781.0,5.0,4645.0
+exercise_day,int64,binaria (0/1),0,2,0.45,0.5,0.0,1.0,,,
+steps_that_day,int64,numérica,0,15200,7496.86,3460.42,500.0,20000.0,272.0,2240.0,15.0
+nap_duration_mins,int64,numérica,0,108,14.94,21.39,0.0,116.0,888.0,58045.0,1.0
+stress_score,float64,numérica,0,91,5.73,1.62,1.0,10.0,2153.0,766.0,207.0
+work_hours_that_day,float64,numérica,0,180,7.13,3.48,0.0,18.0,28.0,3648.0,7.0
+chronotype,str,categórica,0,3,,,,,,,
+mental_health_condition,str,categórica,0,4,,,,,,,
+heart_rate_resting_bpm,int64,numérica,0,53,66.57,7.23,45.0,99.0,1299.0,188.0,1.0
+sleep_aid_used,int64,binaria (0/1),0,2,0.56,0.5,0.0,1.0,,,
+shift_work,int64,binaria (0/1),0,2,0.08,0.28,0.0,1.0,,,
+room_temperature_celsius,float64,numérica,0,131,20.54,2.9,15.0,28.0,0.0,3447.0,648.0
+weekend_sleep_diff_hrs,float64,numérica,0,401,1.2,0.79,-1.0,3.0,341.0,272.0,1221.0
+season,str,categórica,0,4,,,,,,,
+day_type,str,categórica,0,2,,,,,,,
+cognitive_performance_score,float64,objetivo,0,1001,59.23,22.25,0.0,100.0,0.0,624.0,2400.0
+sleep_disorder_risk,str,categórica,0,4,,,,,,,
+felt_rested,int64,binaria (0/1),0,2,0.39,0.49,0.0,1.0,,,

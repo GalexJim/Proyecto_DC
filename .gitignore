@@ -1,0 +1,11 @@
+# Entornos y caché
+.venv/
+__pycache__/
+*.pyc
+
+# Material de terceros (no se redistribuye)
+Sources/
+
+# Configuración local
+.vscode/
+.claude/

@@ -1,0 +1,30 @@
+﻿variable,nivel,n,MAE_Ridge (lineal),sesgo_Ridge (lineal),MAE_Gradient Boosting (árboles),sesgo_Gradient Boosting (árboles)
+tramo_real,=0,129,3.379,-3.379,3.902,-3.902
+tramo_real,"(0,20]",809,6.198,-4.52,5.023,-3.181
+tramo_real,"(20,40]",3078,5.453,-2.361,4.716,-1.269
+tramo_real,"(40,60]",5903,5.179,-0.883,4.589,-0.527
+tramo_real,"(60,80]",6310,5.282,0.74,4.661,0.415
+tramo_real,"(80,100)",3312,5.836,3.386,4.485,2.233
+tramo_real,=100,459,3.959,3.959,3.186,3.186
+sleep_disorder_risk,Healthy,10774,5.298,0.018,4.514,-0.079
+sleep_disorder_risk,Mild,6780,5.512,0.071,4.715,0.204
+sleep_disorder_risk,Moderate,1639,5.424,0.285,4.746,0.376
+sleep_disorder_risk,Severe,807,4.871,-0.019,4.347,0.289
+mental_health_condition,Anxiety,3008,5.367,0.226,4.745,0.149
+mental_health_condition,Both,1011,5.997,0.005,4.596,-0.053
+mental_health_condition,Depression,1977,6.311,-0.287,4.654,-0.009
+mental_health_condition,Healthy,14004,5.184,0.072,4.554,0.072
+day_type,Weekday,14255,5.195,0.064,4.657,0.068
+day_type,Weekend,5745,5.783,0.039,4.439,0.07
+occupation,Doctor,1517,5.143,0.081,4.652,0.069
+occupation,Driver,1418,5.158,0.01,4.604,0.063
+occupation,Freelancer,1432,5.773,0.058,4.457,0.075
+occupation,Homemaker,1148,5.471,-0.142,4.397,0.035
+occupation,Lawyer,983,5.22,0.009,4.699,-0.004
+occupation,Manager,1667,5.076,0.159,4.455,0.096
+occupation,Nurse,2056,5.123,-0.191,4.726,0.01
+occupation,Retired,1427,6.947,0.88,4.388,0.399
+occupation,Sales,1404,5.4,-0.343,4.911,-0.2
+occupation,Software Engineer,2401,5.106,-0.113,4.589,-0.019
+occupation,Student,2949,5.095,0.221,4.582,0.183
+occupation,Teacher,1598,5.449,0.025,4.649,0.049

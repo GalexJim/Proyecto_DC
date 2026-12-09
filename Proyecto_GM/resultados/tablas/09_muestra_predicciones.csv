@@ -1,0 +1,21 @@
+﻿,real,pred_Ridge (lineal),pred_Gradient Boosting (árboles),sleep_quality_score,sleep_duration_hrs,stress_score,sleep_disorder_risk,mental_health_condition,occupation,day_type,exercise_day
+12780,68.0,61.88,60.03,5.4,6.53,7.0,Healthy,Healthy,Nurse,Weekday,0
+49796,26.5,20.24,20.66,2.9,5.08,5.6,Moderate,Depression,Driver,Weekday,1
+19886,38.0,41.42,43.74,2.9,5.14,6.3,Moderate,Both,Software Engineer,Weekday,1
+7662,87.3,91.27,87.8,6.5,8.23,4.8,Healthy,Healthy,Software Engineer,Weekend,1
+41173,57.0,61.8,62.55,4.7,8.07,5.3,Healthy,Depression,Freelancer,Weekday,1
+4513,60.1,48.37,50.98,4.8,7.07,6.2,Healthy,Healthy,Nurse,Weekend,0
+1786,52.0,59.4,60.66,4.9,5.61,5.3,Mild,Healthy,Software Engineer,Weekday,0
+19646,55.3,53.5,55.9,3.3,5.65,7.9,Mild,Healthy,Manager,Weekday,1
+24479,63.6,58.21,55.68,4.2,5.14,7.5,Mild,Healthy,Student,Weekday,1
+97083,88.9,84.75,84.9,6.4,6.5,4.9,Healthy,Healthy,Homemaker,Weekday,1
+45752,17.2,19.29,16.28,1.8,4.58,8.0,Severe,Both,Lawyer,Weekday,1
+81986,76.0,78.99,79.91,6.8,8.29,2.6,Healthy,Healthy,Retired,Weekday,0
+33645,91.2,86.25,90.81,7.1,6.95,3.1,Healthy,Healthy,Retired,Weekday,0
+1095,71.4,74.78,78.16,6.3,6.88,4.7,Healthy,Healthy,Sales,Weekend,0
+75772,51.0,41.22,43.36,3.1,5.63,7.4,Mild,Healthy,Doctor,Weekend,1
+33871,25.8,36.98,32.62,3.7,4.41,7.3,Mild,Healthy,Nurse,Weekday,0
+98723,83.1,89.22,84.57,7.2,8.32,3.6,Healthy,Healthy,Homemaker,Weekend,0
+76283,32.3,31.62,29.05,3.6,4.89,8.6,Mild,Healthy,Nurse,Weekday,0
+49942,24.7,37.15,29.37,3.2,4.28,5.2,Mild,Healthy,Manager,Weekday,0
+63016,54.7,42.07,44.36,2.8,6.15,8.2,Mild,Healthy,Doctor,Weekend,1

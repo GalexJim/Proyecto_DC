@@ -1,0 +1,941 @@
+{
+  "semilla": 42,
+  "inspeccion": {
+    "filas": 100000,
+    "columnas": 32,
+    "faltantes_totales": 0,
+    "duplicados_filas": 0,
+    "duplicados_sin_id": 0,
+    "id_unico": true,
+    "numericas": [
+      "age",
+      "bmi",
+      "sleep_duration_hrs",
+      "sleep_quality_score",
+      "rem_percentage",
+      "deep_sleep_percentage",
+      "sleep_latency_mins",
+      "wake_episodes_per_night",
+      "caffeine_mg_before_bed",
+      "alcohol_units_before_bed",
+      "screen_time_before_bed_mins",
+      "exercise_day",
+      "steps_that_day",
+      "nap_duration_mins",
+      "stress_score",
+      "work_hours_that_day",
+      "heart_rate_resting_bpm",
+      "sleep_aid_used",
+      "shift_work",
+      "room_temperature_celsius",
+      "weekend_sleep_diff_hrs",
+      "felt_rested"
+    ],
+    "categoricas": [
+      "gender",
+      "occupation",
+      "country",
+      "chronotype",
+      "mental_health_condition",
+      "season",
+      "day_type",
+      "sleep_disorder_risk"
+    ],
+    "binarias": [
+      "exercise_day",
+      "sleep_aid_used",
+      "shift_work",
+      "felt_rested"
+    ],
+    "objetivo_en_0": 624,
+    "objetivo_en_100": 2400
+  },
+  "frecuencias_categoricas": {
+    "gender": {
+      "Female": 50203,
+      "Male": 47823,
+      "Other": 1974
+    },
+    "occupation": {
+      "Student": 14851,
+      "Software Engineer": 12068,
+      "Nurse": 10073,
+      "Manager": 8101,
+      "Teacher": 8047,
+      "Doctor": 7868,
+      "Retired": 7036,
+      "Sales": 7017,
+      "Freelancer": 7016,
+      "Driver": 6996,
+      "Homemaker": 5923,
+      "Lawyer": 5004
+    },
+    "country": {
+      "USA": 20050,
+      "India": 17840,
+      "Japan": 8089,
+      "UK": 8024,
+      "Brazil": 7146,
+      "Germany": 6026,
+      "Canada": 4995,
+      "France": 4982,
+      "Australia": 4948,
+      "Italy": 4018,
+      "South Korea": 3971,
+      "Mexico": 3888,
+      "Netherlands": 3040,
+      "Spain": 2011,
+      "Sweden": 972
+    },
+    "chronotype": {
+      "Neutral": 45396,
+      "Evening": 29643,
+      "Morning": 24961
+    },
+    "mental_health_condition": {
+      "Healthy": 69993,
+      "Anxiety": 15134,
+      "Depression": 9854,
+      "Both": 5019
+    },
+    "season": {
+      "Summer": 25121,
+      "Spring": 25110,
+      "Autumn": 24892,
+      "Winter": 24877
+    },
+    "day_type": {
+      "Weekday": 71428,
+      "Weekend": 28572
+    },
+    "sleep_disorder_risk": {
+      "Healthy": 54156,
+      "Mild": 33479,
+      "Moderate": 8299,
+      "Severe": 4066
+    }
+  },
+  "fuga": [
+    {
+      "variable": "sleep_disorder_risk",
+      "exactitud_sin_objetivo": 0.7527799874506814,
+      "exactitud_con_objetivo": 0.7544899601512965,
+      "principales_determinantes": "sleep_quality_score (0.67), bmi (0.13), sleep_duration_hrs (0.12)"
+    },
+    {
+      "variable": "felt_rested",
+      "exactitud_sin_objetivo": 0.7382500056475935,
+      "exactitud_con_objetivo": 0.7382300054475915,
+      "principales_determinantes": "sleep_quality_score (0.65), sleep_duration_hrs (0.25), wake_episodes_per_night (0.06)"
+    },
+    {
+      "variable": "sleep_quality_score",
+      "exactitud_sin_objetivo": NaN,
+      "exactitud_con_objetivo": NaN,
+      "principales_determinantes": "R² al predecirla con el resto de predictores = 0.837"
+    }
+  ],
+  "division": {
+    "n_train": 80000,
+    "n_test": 20000,
+    "media_train": 59.218644999999995,
+    "media_test": 59.261894999999996,
+    "sd_train": 22.277161982920987,
+    "sd_test": 22.13985901438475
+  },
+  "objetivo_train": {
+    "media": 59.218644999999995,
+    "mediana": 60.5,
+    "sd": 22.277161982920987,
+    "asimetria": -0.28965326726186336,
+    "p05": 20.0,
+    "p25": 44.1,
+    "p75": 75.7,
+    "p95": 94.5,
+    "pct_en_0": 0.61875,
+    "pct_en_100": 2.42625
+  },
+  "correlaciones": {
+    "stress_score": {
+      "pearson": -0.591,
+      "spearman": -0.589
+    },
+    "work_hours_that_day": {
+      "pearson": -0.345,
+      "spearman": -0.343
+    },
+    "wake_episodes_per_night": {
+      "pearson": -0.295,
+      "spearman": -0.283
+    },
+    "shift_work": {
+      "pearson": -0.256,
+      "spearman": -0.24
+    },
+    "alcohol_units_before_bed": {
+      "pearson": -0.239,
+      "spearman": -0.216
+    },
+    "sleep_latency_mins": {
+      "pearson": -0.224,
+      "spearman": -0.213
+    },
+    "heart_rate_resting_bpm": {
+      "pearson": -0.092,
+      "spearman": -0.09
+    },
+    "age": {
+      "pearson": -0.067,
+      "spearman": -0.064
+    },
+    "caffeine_mg_before_bed": {
+      "pearson": -0.064,
+      "spearman": -0.054
+    },
+    "screen_time_before_bed_mins": {
+      "pearson": -0.044,
+      "spearman": -0.053
+    },
+    "bmi": {
+      "pearson": -0.036,
+      "spearman": -0.035
+    },
+    "nap_duration_mins": {
+      "pearson": -0.019,
+      "spearman": -0.013
+    },
+    "room_temperature_celsius": {
+      "pearson": -0.008,
+      "spearman": -0.009
+    },
+    "weekend_sleep_diff_hrs": {
+      "pearson": -0.003,
+      "spearman": -0.004
+    },
+    "sleep_aid_used": {
+      "pearson": 0.044,
+      "spearman": 0.045
+    },
+    "steps_that_day": {
+      "pearson": 0.135,
+      "spearman": 0.134
+    },
+    "exercise_day": {
+      "pearson": 0.256,
+      "spearman": 0.251
+    },
+    "deep_sleep_percentage": {
+      "pearson": 0.28,
+      "spearman": 0.268
+    },
+    "rem_percentage": {
+      "pearson": 0.445,
+      "spearman": 0.426
+    },
+    "felt_rested": {
+      "pearson": 0.453,
+      "spearman": 0.459
+    },
+    "sleep_duration_hrs": {
+      "pearson": 0.62,
+      "spearman": 0.656
+    },
+    "sleep_quality_score": {
+      "pearson": 0.86,
+      "spearman": 0.86
+    }
+  },
+  "eta2_categoricas": {
+    "sleep_disorder_risk": 0.5035,
+    "mental_health_condition": 0.1728,
+    "occupation": 0.1563,
+    "day_type": 0.0954,
+    "exercise_day": 0.0654,
+    "shift_work": 0.0653,
+    "sleep_aid_used": 0.0019,
+    "chronotype": 0.0017,
+    "country": 0.0002,
+    "season": 0.0,
+    "gender": 0.0
+  },
+  "pares_predictores_mas_correlacionados": [
+    [
+      "sleep_duration_hrs",
+      "sleep_quality_score",
+      0.648
+    ],
+    [
+      "sleep_quality_score",
+      "stress_score",
+      -0.638
+    ],
+    [
+      "exercise_day",
+      "steps_that_day",
+      0.524
+    ],
+    [
+      "sleep_duration_hrs",
+      "stress_score",
+      -0.5
+    ],
+    [
+      "stress_score",
+      "work_hours_that_day",
+      0.494
+    ],
+    [
+      "sleep_quality_score",
+      "felt_rested",
+      0.48
+    ],
+    [
+      "age",
+      "deep_sleep_percentage",
+      -0.466
+    ],
+    [
+      "sleep_duration_hrs",
+      "felt_rested",
+      0.444
+    ]
+  ],
+  "hiperparametros_hgb": {
+    "A_completo": {
+      "l2_regularization": 0.15601864044243652,
+      "learning_rate": 0.02864339657822303,
+      "max_iter": 530,
+      "max_leaf_nodes": 25,
+      "min_samples_leaf": 107
+    },
+    "B_sin_resumen": {
+      "l2_regularization": 0.15601864044243652,
+      "learning_rate": 0.02864339657822303,
+      "max_iter": 530,
+      "max_leaf_nodes": 25,
+      "min_samples_leaf": 107
+    }
+  },
+  "alpha_ridge": {
+    "A_completo": 10.0,
+    "B_sin_resumen": 10.0
+  },
+  "metricas_prueba": [
+    {
+      "escenario": "A_completo",
+      "modelo": "Línea base (media)",
+      "MAE": 18.0473,
+      "RMSE": 22.1393,
+      "R2": -0.0,
+      "MAE_sin_recorte": 18.0473,
+      "RMSE_sin_recorte": 22.1393,
+      "pct_pred_fuera_0_100": 0.0
+    },
+    {
+      "escenario": "A_completo",
+      "modelo": "Ridge (lineal)",
+      "MAE": 5.3639,
+      "RMSE": 6.8399,
+      "R2": 0.9046,
+      "MAE_sin_recorte": 5.4448,
+      "RMSE_sin_recorte": 6.9054,
+      "pct_pred_fuera_0_100": 1.71
+    },
+    {
+      "escenario": "A_completo",
+      "modelo": "Gradient Boosting (árboles)",
+      "MAE": 4.5946,
+      "RMSE": 5.7695,
+      "R2": 0.9321,
+      "MAE_sin_recorte": 4.6089,
+      "RMSE_sin_recorte": 5.7732,
+      "pct_pred_fuera_0_100": 0.83
+    },
+    {
+      "escenario": "B_sin_resumen",
+      "modelo": "Línea base (media)",
+      "MAE": 18.0473,
+      "RMSE": 22.1393,
+      "R2": -0.0,
+      "MAE_sin_recorte": 18.0473,
+      "RMSE_sin_recorte": 22.1393,
+      "pct_pred_fuera_0_100": 0.0
+    },
+    {
+      "escenario": "B_sin_resumen",
+      "modelo": "Ridge (lineal)",
+      "MAE": 6.9326,
+      "RMSE": 8.8399,
+      "R2": 0.8406,
+      "MAE_sin_recorte": 7.0468,
+      "RMSE_sin_recorte": 8.9759,
+      "pct_pred_fuera_0_100": 1.985
+    },
+    {
+      "escenario": "B_sin_resumen",
+      "modelo": "Gradient Boosting (árboles)",
+      "MAE": 5.4833,
+      "RMSE": 6.9114,
+      "R2": 0.9025,
+      "MAE_sin_recorte": 5.4984,
+      "RMSE_sin_recorte": 6.9163,
+      "pct_pred_fuera_0_100": 0.745
+    }
+  ],
+  "metricas_cv": [
+    {
+      "escenario": "A_completo",
+      "modelo": "Línea base (media)",
+      "MAE_cv_media": 18.1557,
+      "MAE_cv_sd": 0.1134,
+      "RMSE_cv_media": 22.2776,
+      "RMSE_cv_sd": 0.1086,
+      "R2_cv_media": -0.0002
+    },
+    {
+      "escenario": "A_completo",
+      "modelo": "Ridge (lineal)",
+      "MAE_cv_media": 5.4104,
+      "MAE_cv_sd": 0.0253,
+      "RMSE_cv_media": 6.8474,
+      "RMSE_cv_sd": 0.038,
+      "R2_cv_media": 0.9055
+    },
+    {
+      "escenario": "A_completo",
+      "modelo": "Gradient Boosting (árboles)",
+      "MAE_cv_media": 4.5845,
+      "MAE_cv_sd": 0.0345,
+      "RMSE_cv_media": 5.7654,
+      "RMSE_cv_sd": 0.0413,
+      "R2_cv_media": 0.933
+    },
+    {
+      "escenario": "B_sin_resumen",
+      "modelo": "Línea base (media)",
+      "MAE_cv_media": 18.1557,
+      "MAE_cv_sd": 0.1134,
+      "RMSE_cv_media": 22.2776,
+      "RMSE_cv_sd": 0.1086,
+      "R2_cv_media": -0.0002
+    },
+    {
+      "escenario": "B_sin_resumen",
+      "modelo": "Ridge (lineal)",
+      "MAE_cv_media": 7.0378,
+      "MAE_cv_sd": 0.0545,
+      "RMSE_cv_media": 8.9708,
+      "RMSE_cv_sd": 0.0506,
+      "R2_cv_media": 0.8378
+    },
+    {
+      "escenario": "B_sin_resumen",
+      "modelo": "Gradient Boosting (árboles)",
+      "MAE_cv_media": 5.5135,
+      "MAE_cv_sd": 0.0372,
+      "RMSE_cv_media": 6.9117,
+      "RMSE_cv_sd": 0.0359,
+      "R2_cv_media": 0.9037
+    }
+  ],
+  "bootstrap_dif_MAE_ridge_menos_hgb": {
+    "A_completo": {
+      "estimacion": 0.769259989248231,
+      "ic95_inf": 0.7242928293982269,
+      "ic95_sup": 0.8147245252894529
+    },
+    "B_sin_resumen": {
+      "estimacion": 1.4493437562510436,
+      "ic95_inf": 1.3807195434926913,
+      "ic95_sup": 1.5116042159433905
+    }
+  },
+  "error_por_subgrupo": [
+    {
+      "variable": "tramo_real",
+      "nivel": "=0",
+      "n": 129,
+      "MAE_Ridge (lineal)": 3.379,
+      "sesgo_Ridge (lineal)": -3.379,
+      "MAE_Gradient Boosting (árboles)": 3.902,
+      "sesgo_Gradient Boosting (árboles)": -3.902
+    },
+    {
+      "variable": "tramo_real",
+      "nivel": "(0,20]",
+      "n": 809,
+      "MAE_Ridge (lineal)": 6.198,
+      "sesgo_Ridge (lineal)": -4.52,
+      "MAE_Gradient Boosting (árboles)": 5.023,
+      "sesgo_Gradient Boosting (árboles)": -3.181
+    },
+    {
+      "variable": "tramo_real",
+      "nivel": "(20,40]",
+      "n": 3078,
+      "MAE_Ridge (lineal)": 5.453,
+      "sesgo_Ridge (lineal)": -2.361,
+      "MAE_Gradient Boosting (árboles)": 4.716,
+      "sesgo_Gradient Boosting (árboles)": -1.269
+    },
+    {
+      "variable": "tramo_real",
+      "nivel": "(40,60]",
+      "n": 5903,
+      "MAE_Ridge (lineal)": 5.179,
+      "sesgo_Ridge (lineal)": -0.883,
+      "MAE_Gradient Boosting (árboles)": 4.589,
+      "sesgo_Gradient Boosting (árboles)": -0.527
+    },
+    {
+      "variable": "tramo_real",
+      "nivel": "(60,80]",
+      "n": 6310,
+      "MAE_Ridge (lineal)": 5.282,
+      "sesgo_Ridge (lineal)": 0.74,
+      "MAE_Gradient Boosting (árboles)": 4.661,
+      "sesgo_Gradient Boosting (árboles)": 0.415
+    },
+    {
+      "variable": "tramo_real",
+      "nivel": "(80,100)",
+      "n": 3312,
+      "MAE_Ridge (lineal)": 5.836,
+      "sesgo_Ridge (lineal)": 3.386,
+      "MAE_Gradient Boosting (árboles)": 4.485,
+      "sesgo_Gradient Boosting (árboles)": 2.233
+    },
+    {
+      "variable": "tramo_real",
+      "nivel": "=100",
+      "n": 459,
+      "MAE_Ridge (lineal)": 3.959,
+      "sesgo_Ridge (lineal)": 3.959,
+      "MAE_Gradient Boosting (árboles)": 3.186,
+      "sesgo_Gradient Boosting (árboles)": 3.186
+    },
+    {
+      "variable": "sleep_disorder_risk",
+      "nivel": "Healthy",
+      "n": 10774,
+      "MAE_Ridge (lineal)": 5.298,
+      "sesgo_Ridge (lineal)": 0.018,
+      "MAE_Gradient Boosting (árboles)": 4.514,
+      "sesgo_Gradient Boosting (árboles)": -0.079
+    },
+    {
+      "variable": "sleep_disorder_risk",
+      "nivel": "Mild",
+      "n": 6780,
+      "MAE_Ridge (lineal)": 5.512,
+      "sesgo_Ridge (lineal)": 0.071,
+      "MAE_Gradient Boosting (árboles)": 4.715,
+      "sesgo_Gradient Boosting (árboles)": 0.204
+    },
+    {
+      "variable": "sleep_disorder_risk",
+      "nivel": "Moderate",
+      "n": 1639,
+      "MAE_Ridge (lineal)": 5.424,
+      "sesgo_Ridge (lineal)": 0.285,
+      "MAE_Gradient Boosting (árboles)": 4.746,
+      "sesgo_Gradient Boosting (árboles)": 0.376
+    },
+    {
+      "variable": "sleep_disorder_risk",
+      "nivel": "Severe",
+      "n": 807,
+      "MAE_Ridge (lineal)": 4.871,
+      "sesgo_Ridge (lineal)": -0.019,
+      "MAE_Gradient Boosting (árboles)": 4.347,
+      "sesgo_Gradient Boosting (árboles)": 0.289
+    },
+    {
+      "variable": "mental_health_condition",
+      "nivel": "Anxiety",
+      "n": 3008,
+      "MAE_Ridge (lineal)": 5.367,
+      "sesgo_Ridge (lineal)": 0.226,
+      "MAE_Gradient Boosting (árboles)": 4.745,
+      "sesgo_Gradient Boosting (árboles)": 0.149
+    },
+    {
+      "variable": "mental_health_condition",
+      "nivel": "Both",
+      "n": 1011,
+      "MAE_Ridge (lineal)": 5.997,
+      "sesgo_Ridge (lineal)": 0.005,
+      "MAE_Gradient Boosting (árboles)": 4.596,
+      "sesgo_Gradient Boosting (árboles)": -0.053
+    },
+    {
+      "variable": "mental_health_condition",
+      "nivel": "Depression",
+      "n": 1977,
+      "MAE_Ridge (lineal)": 6.311,
+      "sesgo_Ridge (lineal)": -0.287,
+      "MAE_Gradient Boosting (árboles)": 4.654,
+      "sesgo_Gradient Boosting (árboles)": -0.009
+    },
+    {
+      "variable": "mental_health_condition",
+      "nivel": "Healthy",
+      "n": 14004,
+      "MAE_Ridge (lineal)": 5.184,
+      "sesgo_Ridge (lineal)": 0.072,
+      "MAE_Gradient Boosting (árboles)": 4.554,
+      "sesgo_Gradient Boosting (árboles)": 0.072
+    },
+    {
+      "variable": "day_type",
+      "nivel": "Weekday",
+      "n": 14255,
+      "MAE_Ridge (lineal)": 5.195,
+      "sesgo_Ridge (lineal)": 0.064,
+      "MAE_Gradient Boosting (árboles)": 4.657,
+      "sesgo_Gradient Boosting (árboles)": 0.068
+    },
+    {
+      "variable": "day_type",
+      "nivel": "Weekend",
+      "n": 5745,
+      "MAE_Ridge (lineal)": 5.783,
+      "sesgo_Ridge (lineal)": 0.039,
+      "MAE_Gradient Boosting (árboles)": 4.439,
+      "sesgo_Gradient Boosting (árboles)": 0.07
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Doctor",
+      "n": 1517,
+      "MAE_Ridge (lineal)": 5.143,
+      "sesgo_Ridge (lineal)": 0.081,
+      "MAE_Gradient Boosting (árboles)": 4.652,
+      "sesgo_Gradient Boosting (árboles)": 0.069
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Driver",
+      "n": 1418,
+      "MAE_Ridge (lineal)": 5.158,
+      "sesgo_Ridge (lineal)": 0.01,
+      "MAE_Gradient Boosting (árboles)": 4.604,
+      "sesgo_Gradient Boosting (árboles)": 0.063
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Freelancer",
+      "n": 1432,
+      "MAE_Ridge (lineal)": 5.773,
+      "sesgo_Ridge (lineal)": 0.058,
+      "MAE_Gradient Boosting (árboles)": 4.457,
+      "sesgo_Gradient Boosting (árboles)": 0.075
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Homemaker",
+      "n": 1148,
+      "MAE_Ridge (lineal)": 5.471,
+      "sesgo_Ridge (lineal)": -0.142,
+      "MAE_Gradient Boosting (árboles)": 4.397,
+      "sesgo_Gradient Boosting (árboles)": 0.035
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Lawyer",
+      "n": 983,
+      "MAE_Ridge (lineal)": 5.22,
+      "sesgo_Ridge (lineal)": 0.009,
+      "MAE_Gradient Boosting (árboles)": 4.699,
+      "sesgo_Gradient Boosting (árboles)": -0.004
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Manager",
+      "n": 1667,
+      "MAE_Ridge (lineal)": 5.076,
+      "sesgo_Ridge (lineal)": 0.159,
+      "MAE_Gradient Boosting (árboles)": 4.455,
+      "sesgo_Gradient Boosting (árboles)": 0.096
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Nurse",
+      "n": 2056,
+      "MAE_Ridge (lineal)": 5.123,
+      "sesgo_Ridge (lineal)": -0.191,
+      "MAE_Gradient Boosting (árboles)": 4.726,
+      "sesgo_Gradient Boosting (árboles)": 0.01
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Retired",
+      "n": 1427,
+      "MAE_Ridge (lineal)": 6.947,
+      "sesgo_Ridge (lineal)": 0.88,
+      "MAE_Gradient Boosting (árboles)": 4.388,
+      "sesgo_Gradient Boosting (árboles)": 0.399
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Sales",
+      "n": 1404,
+      "MAE_Ridge (lineal)": 5.4,
+      "sesgo_Ridge (lineal)": -0.343,
+      "MAE_Gradient Boosting (árboles)": 4.911,
+      "sesgo_Gradient Boosting (árboles)": -0.2
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Software Engineer",
+      "n": 2401,
+      "MAE_Ridge (lineal)": 5.106,
+      "sesgo_Ridge (lineal)": -0.113,
+      "MAE_Gradient Boosting (árboles)": 4.589,
+      "sesgo_Gradient Boosting (árboles)": -0.019
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Student",
+      "n": 2949,
+      "MAE_Ridge (lineal)": 5.095,
+      "sesgo_Ridge (lineal)": 0.221,
+      "MAE_Gradient Boosting (árboles)": 4.582,
+      "sesgo_Gradient Boosting (árboles)": 0.183
+    },
+    {
+      "variable": "occupation",
+      "nivel": "Teacher",
+      "n": 1598,
+      "MAE_Ridge (lineal)": 5.449,
+      "sesgo_Ridge (lineal)": 0.025,
+      "MAE_Gradient Boosting (árboles)": 4.649,
+      "sesgo_Gradient Boosting (árboles)": 0.049
+    }
+  ],
+  "cuantiles_error_abs_p50_p90_p95_p99": {
+    "Ridge (lineal)": [
+      4.47,
+      11.19,
+      13.45,
+      18.64
+    ],
+    "Gradient Boosting (árboles)": [
+      3.89,
+      9.48,
+      11.29,
+      14.76
+    ]
+  },
+  "pct_error_mayor_10": {
+    "Ridge (lineal)": 14.025000000000002,
+    "Gradient Boosting (árboles)": 8.445
+  },
+  "pct_error_mayor_20": {
+    "Ridge (lineal)": 0.645,
+    "Gradient Boosting (árboles)": 0.055
+  },
+  "mejor_modelo_A": "Gradient Boosting (árboles)",
+  "importancia_top10": {
+    "A_completo": {
+      "Ridge (lineal)": [
+        [
+          "sleep_quality_score",
+          8.627
+        ],
+        [
+          "exercise_day",
+          1.669
+        ],
+        [
+          "rem_percentage",
+          1.44
+        ],
+        [
+          "sleep_duration_hrs",
+          1.313
+        ],
+        [
+          "deep_sleep_percentage",
+          0.809
+        ],
+        [
+          "sleep_disorder_risk",
+          0.703
+        ],
+        [
+          "alcohol_units_before_bed",
+          0.636
+        ],
+        [
+          "mental_health_condition",
+          0.623
+        ],
+        [
+          "stress_score",
+          0.391
+        ],
+        [
+          "day_type",
+          0.143
+        ]
+      ],
+      "Gradient Boosting (árboles)": [
+        [
+          "sleep_quality_score",
+          8.422
+        ],
+        [
+          "sleep_duration_hrs",
+          3.184
+        ],
+        [
+          "exercise_day",
+          1.894
+        ],
+        [
+          "rem_percentage",
+          1.787
+        ],
+        [
+          "mental_health_condition",
+          0.876
+        ],
+        [
+          "deep_sleep_percentage",
+          0.874
+        ],
+        [
+          "alcohol_units_before_bed",
+          0.73
+        ],
+        [
+          "stress_score",
+          0.577
+        ],
+        [
+          "sleep_disorder_risk",
+          0.244
+        ],
+        [
+          "day_type",
+          0.212
+        ]
+      ]
+    },
+    "B_sin_resumen": {
+      "Ridge (lineal)": [
+        [
+          "sleep_duration_hrs",
+          6.011
+        ],
+        [
+          "mental_health_condition",
+          3.454
+        ],
+        [
+          "stress_score",
+          2.309
+        ],
+        [
+          "rem_percentage",
+          2.154
+        ],
+        [
+          "exercise_day",
+          1.323
+        ],
+        [
+          "wake_episodes_per_night",
+          0.883
+        ],
+        [
+          "deep_sleep_percentage",
+          0.675
+        ],
+        [
+          "alcohol_units_before_bed",
+          0.572
+        ],
+        [
+          "shift_work",
+          0.456
+        ],
+        [
+          "sleep_latency_mins",
+          0.171
+        ]
+      ],
+      "Gradient Boosting (árboles)": [
+        [
+          "sleep_duration_hrs",
+          8.382
+        ],
+        [
+          "mental_health_condition",
+          3.475
+        ],
+        [
+          "rem_percentage",
+          2.542
+        ],
+        [
+          "stress_score",
+          2.292
+        ],
+        [
+          "exercise_day",
+          1.645
+        ],
+        [
+          "wake_episodes_per_night",
+          1.057
+        ],
+        [
+          "deep_sleep_percentage",
+          0.754
+        ],
+        [
+          "alcohol_units_before_bed",
+          0.68
+        ],
+        [
+          "shift_work",
+          0.358
+        ],
+        [
+          "day_type",
+          0.197
+        ]
+      ]
+    }
+  },
+  "coef_ridge_extremos": {
+    "cat__sleep_disorder_risk_Severe": -8.443,
+    "cat__sleep_disorder_risk_Moderate": -6.518,
+    "cat__mental_health_condition_Both": -5.975,
+    "cat__mental_health_condition_Depression": -3.954,
+    "cat__occupation_Retired": -3.951,
+    "cat__sleep_disorder_risk_Mild": -3.628,
+    "num__alcohol_units_before_bed": -2.403,
+    "num__stress_score": -1.805,
+    "num__sleep_latency_mins": 0.574,
+    "cat__mental_health_condition_Healthy": 2.184,
+    "cat__day_type_Weekend": 2.297,
+    "num__deep_sleep_percentage": 2.727,
+    "num__sleep_duration_hrs": 3.514,
+    "num__rem_percentage": 3.71,
+    "num__exercise_day": 3.992,
+    "num__sleep_quality_score": 11.415
+  },
+  "categorias_referencia": {
+    "gender": "Female",
+    "occupation": "Doctor",
+    "country": "Australia",
+    "chronotype": "Evening",
+    "mental_health_condition": "Anxiety",
+    "season": "Autumn",
+    "day_type": "Weekday",
+    "sleep_disorder_risk": "Healthy"
+  }
+}
