@@ -1,0 +1,5 @@
+﻿caso,modo_modelo,puntaje_estimado,ic80_inf,ic80_sup,nivel_riesgo,semaforo,campos_autocompletados,top_3_factores
+Caso 1: Adulto con buenos hábitos de sueño,consulta_estandar,98.31,87.2,100.0,Bajo,verde,0,Nivel de estrés percibido (1–10): 3.0 (+3.5 pts); Latencia para conciliar el sueño (min): 12.0 (+0.5 pts); Despertares nocturnos por noche: 1.0 (+0.4 pts)
+Caso 2: Profesional con estrés alto y privación de sueño,consulta_estandar,11.74,0.7,22.8,Alto,rojo,0,Duración habitual del sueño (horas): 5.1 (-25.1 pts); Nivel de estrés percibido (1–10): 8.5 (-11.3 pts); Actividad física / ejercicio regular: 0 (-10.5 pts)
+Caso 3: Personal de salud en turnos rotativos + depresión/ansiedad,consulta_estandar,0.0,0.0,11.1,Alto,rojo,0,Duración habitual del sueño (horas): 4.6 (-13.8 pts); Nivel de estrés percibido (1–10): 9.0 (-4.0 pts); Antecedente de salud mental: Both (-3.8 pts)
+Caso 4: Consulta mínima (solo 6 datos clave reportados por el paciente),consulta_estandar,40.06,29.0,51.1,Moderado,naranja,14,Antecedente de salud mental: Depression (-15.7 pts); Duración habitual del sueño (horas): 6.0 (-13.7 pts); Actividad física / ejercicio regular: 0 (-12.3 pts)

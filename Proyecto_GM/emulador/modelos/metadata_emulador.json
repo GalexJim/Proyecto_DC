@@ -1,0 +1,371 @@
+{
+  "version": "1.0-experimental",
+  "escenario_base": "B_sin_resumen (adaptado a consulta médica real)",
+  "semilla": 42,
+  "n_entrenamiento": 80000,
+  "n_prueba": 20000,
+  "advertencia_clinica": "PROTOTIPO EXPERIMENTAL: Modelo entrenado con datos observacionales/sintéticos sin validación clínica externa. Estima asociaciones estadísticas dentro del dataset, no demuestra causalidad ni sustituye evaluación neuropsicológica o médica.",
+  "variables_excluidas": {
+    "resumen_escenario_B": [
+      "sleep_quality_score",
+      "sleep_disorder_risk",
+      "felt_rested"
+    ],
+    "no_disponibles_en_consulta_estandar": [
+      "rem_percentage",
+      "deep_sleep_percentage",
+      "steps_that_day"
+    ],
+    "contexto_no_clinico": [
+      "room_temperature_celsius",
+      "country",
+      "season",
+      "day_type"
+    ]
+  },
+  "modelos": {
+    "consulta_estandar": {
+      "nombre": "consulta_estandar",
+      "archivo": "modelo_consulta_estandar.joblib",
+      "n_variables": 20,
+      "variables": [
+        "age",
+        "gender",
+        "bmi",
+        "heart_rate_resting_bpm",
+        "occupation",
+        "mental_health_condition",
+        "stress_score",
+        "sleep_aid_used",
+        "sleep_duration_hrs",
+        "wake_episodes_per_night",
+        "sleep_latency_mins",
+        "nap_duration_mins",
+        "weekend_sleep_diff_hrs",
+        "chronotype",
+        "exercise_day",
+        "alcohol_units_before_bed",
+        "caffeine_mg_before_bed",
+        "screen_time_before_bed_mins",
+        "shift_work",
+        "work_hours_that_day"
+      ],
+      "metricas_prueba": {
+        "MAE": 6.9005,
+        "RMSE": 8.6588,
+        "R2": 0.847,
+        "R2_pct": 84.7,
+        "precision_escala_pct": 93.1,
+        "reduccion_MAE_vs_base_pct": 61.76,
+        "acierto_5pts_pct": 43.74,
+        "acierto_10pts_pct": 75.1,
+        "acierto_20pts_pct": 97.95,
+        "margen_incertidumbre_p80": 11.06,
+        "margen_incertidumbre_p90": 14.2
+      },
+      "metricas_cv5": {
+        "MAE_media": 6.9495,
+        "MAE_sd": 0.0459,
+        "RMSE_media": 8.7075,
+        "R2_media": 0.8472
+      }
+    },
+    "consulta_wearable": {
+      "nombre": "consulta_wearable",
+      "archivo": "modelo_consulta_wearable.joblib",
+      "n_variables": 22,
+      "variables": [
+        "age",
+        "gender",
+        "bmi",
+        "heart_rate_resting_bpm",
+        "occupation",
+        "mental_health_condition",
+        "stress_score",
+        "sleep_aid_used",
+        "sleep_duration_hrs",
+        "wake_episodes_per_night",
+        "sleep_latency_mins",
+        "nap_duration_mins",
+        "weekend_sleep_diff_hrs",
+        "chronotype",
+        "exercise_day",
+        "alcohol_units_before_bed",
+        "caffeine_mg_before_bed",
+        "screen_time_before_bed_mins",
+        "shift_work",
+        "work_hours_that_day",
+        "rem_percentage",
+        "deep_sleep_percentage"
+      ],
+      "metricas_prueba": {
+        "MAE": 5.5936,
+        "RMSE": 7.0422,
+        "R2": 0.8988,
+        "R2_pct": 89.88,
+        "precision_escala_pct": 94.41,
+        "reduccion_MAE_vs_base_pct": 69.01,
+        "acierto_5pts_pct": 52.46,
+        "acierto_10pts_pct": 84.45,
+        "acierto_20pts_pct": 99.48,
+        "margen_incertidumbre_p80": 9.05,
+        "margen_incertidumbre_p90": 11.53
+      },
+      "metricas_cv5": {
+        "MAE_media": 5.63,
+        "MAE_sd": 0.0433,
+        "RMSE_media": 7.0618,
+        "R2_media": 0.8995
+      }
+    }
+  },
+  "esquema_variables": {
+    "age": {
+      "tipo": "numerica",
+      "min": 18.0,
+      "max": 69.0,
+      "mediana": 33.0,
+      "media": 34.678,
+      "p10": 21.0,
+      "p90": 50.0
+    },
+    "gender": {
+      "tipo": "categorica",
+      "categorias": [
+        "Female",
+        "Male",
+        "Other"
+      ],
+      "moda": "Female"
+    },
+    "bmi": {
+      "tipo": "numerica",
+      "min": 16.0,
+      "max": 45.0,
+      "mediana": 26.3,
+      "media": 26.287,
+      "p10": 20.5,
+      "p90": 32.1
+    },
+    "heart_rate_resting_bpm": {
+      "tipo": "numerica",
+      "min": 45.0,
+      "max": 99.0,
+      "mediana": 67.0,
+      "media": 66.574,
+      "p10": 57.0,
+      "p90": 76.0
+    },
+    "occupation": {
+      "tipo": "categorica",
+      "categorias": [
+        "Doctor",
+        "Driver",
+        "Freelancer",
+        "Homemaker",
+        "Lawyer",
+        "Manager",
+        "Nurse",
+        "Retired",
+        "Sales",
+        "Software Engineer",
+        "Student",
+        "Teacher"
+      ],
+      "moda": "Student"
+    },
+    "mental_health_condition": {
+      "tipo": "categorica",
+      "categorias": [
+        "Anxiety",
+        "Both",
+        "Depression",
+        "Healthy"
+      ],
+      "moda": "Healthy"
+    },
+    "stress_score": {
+      "tipo": "numerica",
+      "min": 1.0,
+      "max": 10.0,
+      "mediana": 5.8,
+      "media": 5.737,
+      "p10": 3.7,
+      "p90": 7.7
+    },
+    "sleep_aid_used": {
+      "tipo": "binaria",
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 1.0,
+      "media": 0.562,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "sleep_duration_hrs": {
+      "tipo": "numerica",
+      "min": 3.0,
+      "max": 10.5,
+      "mediana": 6.36,
+      "media": 6.423,
+      "p10": 4.83,
+      "p90": 8.09
+    },
+    "wake_episodes_per_night": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 8.0,
+      "mediana": 3.0,
+      "media": 3.347,
+      "p10": 1.0,
+      "p90": 6.0
+    },
+    "sleep_latency_mins": {
+      "tipo": "numerica",
+      "min": 1.0,
+      "max": 58.0,
+      "mediana": 20.0,
+      "media": 19.84,
+      "p10": 10.0,
+      "p90": 30.0
+    },
+    "nap_duration_mins": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 116.0,
+      "mediana": 0.0,
+      "media": 14.922,
+      "p10": 0.0,
+      "p90": 49.0
+    },
+    "weekend_sleep_diff_hrs": {
+      "tipo": "numerica",
+      "min": -1.0,
+      "max": 3.0,
+      "mediana": 1.2,
+      "media": 1.201,
+      "p10": 0.18,
+      "p90": 2.22
+    },
+    "chronotype": {
+      "tipo": "categorica",
+      "categorias": [
+        "Evening",
+        "Morning",
+        "Neutral"
+      ],
+      "moda": "Neutral"
+    },
+    "exercise_day": {
+      "tipo": "binaria",
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "media": 0.451,
+      "p10": 0.0,
+      "p90": 1.0
+    },
+    "alcohol_units_before_bed": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 6.0,
+      "mediana": 0.0,
+      "media": 0.597,
+      "p10": 0.0,
+      "p90": 2.0
+    },
+    "caffeine_mg_before_bed": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 400.0,
+      "mediana": 0.0,
+      "media": 38.643,
+      "p10": 0.0,
+      "p90": 150.0
+    },
+    "screen_time_before_bed_mins": {
+      "tipo": "numerica",
+      "min": 2.0,
+      "max": 180.0,
+      "mediana": 51.0,
+      "media": 63.545,
+      "p10": 19.0,
+      "p90": 133.0
+    },
+    "shift_work": {
+      "tipo": "binaria",
+      "min": 0.0,
+      "max": 1.0,
+      "mediana": 0.0,
+      "media": 0.084,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "work_hours_that_day": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 18.0,
+      "mediana": 7.4,
+      "media": 7.135,
+      "p10": 2.2,
+      "p90": 11.5
+    },
+    "rem_percentage": {
+      "tipo": "numerica",
+      "min": 10.0,
+      "max": 30.0,
+      "mediana": 20.3,
+      "media": 20.243,
+      "p10": 15.8,
+      "p90": 24.6
+    },
+    "deep_sleep_percentage": {
+      "tipo": "numerica",
+      "min": 5.0,
+      "max": 30.0,
+      "mediana": 20.3,
+      "media": 20.259,
+      "p10": 14.7,
+      "p90": 25.8
+    }
+  },
+  "perfil_referencia_saludable": {
+    "age": 32.0,
+    "gender": "Female",
+    "bmi": 26.0,
+    "heart_rate_resting_bpm": 66.0,
+    "occupation": "Retired",
+    "mental_health_condition": "Healthy",
+    "stress_score": 4.7,
+    "sleep_aid_used": 1.0,
+    "sleep_duration_hrs": 7.33,
+    "wake_episodes_per_night": 2.0,
+    "sleep_latency_mins": 17.0,
+    "nap_duration_mins": 0.0,
+    "weekend_sleep_diff_hrs": 1.2,
+    "chronotype": "Neutral",
+    "exercise_day": 1.0,
+    "alcohol_units_before_bed": 0.0,
+    "caffeine_mg_before_bed": 0.0,
+    "screen_time_before_bed_mins": 47.0,
+    "shift_work": 0.0,
+    "work_hours_that_day": 5.5,
+    "rem_percentage": 22.1,
+    "deep_sleep_percentage": 21.9
+  },
+  "umbrales_riesgo_experimental": {
+    "criterio": "Basado en percentiles del puntaje cognitivo en entrenamiento (0–100)",
+    "alto_max": 35.1,
+    "moderado_max": 51.2,
+    "leve_max": 69.4,
+    "bajo_min": 69.4,
+    "distribucion_train": {
+      "media": 59.22,
+      "mediana": 60.5,
+      "p15": 35.1,
+      "p35": 51.2,
+      "p65": 69.4,
+      "p75": 75.7
+    }
+  }
+}
